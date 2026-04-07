@@ -1,0 +1,69 @@
+{
+  "brandName": "Wong's Chinese Takeaway",
+  "primaryColor": "#E63946",
+  "heroHeadline": "Authentic Chinese Flavours, Delivered Fresh to Your Door",
+  "subHeadline": "Serving London with modern, delicious, and authentic takeaway cuisine since 2010.",
+  "ctaText": "Order Online Now",
+  "about": {
+    "title": "Our Story",
+    "story": "Founded by the Wong family in London, we've spent over a decade perfecting the art of Chinese takeaway. We blend traditional family recipes with modern culinary techniques to create dishes that are both authentic and exciting.",
+    "mission": "To deliver exceptional, fresh Chinese cuisine with convenience and a modern touch, right to the heart of London."
+  },
+  "services": [
+    {
+      "title": "Online Ordering",
+      "description": "Order your favourite dishes seamlessly through our modern website or app for quick collection or fast delivery."
+    },
+    {
+      "title": "Fresh & Fast Delivery",
+      "description": "Enjoy hot, freshly prepared meals delivered promptly to your home or office across London."
+    },
+    {
+      "title": "Customisable Meals",
+      "description": "Tailor your order to your taste with our range of customisation options for spice levels, ingredients, and portion sizes."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah L.",
+      "text": "The best Chinese takeaway in London! The online ordering is so easy, and the food always arrives hot and incredibly flavourful. A weekly staple for our family.",
+      "role": "Regular Customer, Islington"
+    },
+    {
+      "name": "David Chen",
+      "text": "As someone who grew up with authentic Chinese cooking, I can say Wong's hits the perfect balance. Modern convenience without compromising on genuine taste. Highly recommend the crispy chilli beef!",
+      "role": "Food Blogger"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are your delivery areas and times?",
+      "answer": "We deliver across central and North London. Delivery hours are 5 PM - 11 PM, Monday to Sunday. You can check your specific postcode on our order page."
+    },
+    {
+      "question": "Do you offer vegetarian or vegan options?",
+      "answer": "Yes! We have a dedicated section on our menu with a variety of delicious vegetarian and vegan dishes, all clearly marked."
+    },
+    {
+      "question": "How can I pay for my order?",
+      "answer": "We accept all major credit/debit cards, Apple Pay, and Google Pay securely through our website. We also offer cash on delivery."
+    }
+  ],
+  "contact": {
+    "email": "hello@wongstakeaway.co.uk",
+    "phone": "020 7123 4567",
+    "address": "123 Camden High Street, London, NW1 7JR"
+  },
+  "seo": {
+    "title": "Wong's Chinese Takeaway | Modern Authentic Chinese Food in London",
+    "description": "Order fresh, authentic Chinese takeaway online from Wong's in London. Fast delivery, modern ordering, and family recipes. Your favourite flavours, reimagined."
+  },
+  "images": {
+    "hero": "https://picsum.photos/seed/Wong'sChineseTakeaway/800/600",
+    "services": [
+      "https://picsum.photos/seed/Wong'sChineseTakeaway0/800/600",
+      "https://picsum.photos/seed/Wong'sChineseTakeaway1/800/600",
+      "https://picsum.photos/seed/Wong'sChineseTakeaway2/800/600"
+    ]
+  }
+}
